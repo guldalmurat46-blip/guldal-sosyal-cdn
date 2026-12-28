@@ -1,0 +1,27 @@
+{
+  "tarih": "2026-12-29",
+  "kaynak": "GULDAL_AI_FABRIKASI_RX9060XT",
+  "uretildi_utc": "2026-12-28T21:32:08+00:00",
+  "reel1": {
+    "id": "piston_fatigue_2026-12-29",
+    "marker": "Motor bloğu kırılmadan önce ANSYS bunu nasıl gör",
+    "videoUrl": "https://guldalmurat46-blip.github.io/guldal-sosyal-cdn/reels/2026-12-29/reels_01_piston_fatigue.mp4",
+    "caption": "Motor bloğu kırılmadan önce ANSYS bunu nasıl görür? ⚙️🔥\n\nTek parça statik analiz yerine tam piston–biyel–krank mekanizmasının Transient Dinamik ve Yorulma (Fatigue) FEA simülasyonu.\n🔹 Kritik stres yoğunlaşmaları üretim öncesi tespit edilir\n🔹 Tekrarlı çevrimsel yükte emniyet katsayısı doğrulanır\n\n💾 İleride lazım olur — Kaydet!\n💬 Hangi makine parçasını simüle edelim? Yorumda yaz!\n🔗 Aynı gün teknik teklif: guldalmuhendislik.com.tr\n\n#ansys #ansysmechanical #fea #solidworks #makinemühendisliği #yorulma #simülasyon #mühendislik #tasarım #reels",
+    "dinamik": true
+  },
+  "reel2": {
+    "id": "wind_blade_cfd_2026-12-29",
+    "marker": "Rüzgar türbini kanadında küçük açı farkı verimi",
+    "videoUrl": "https://guldalmurat46-blip.github.io/guldal-sosyal-cdn/reels/2026-12-29/reels_02_wind_blade_cfd.mp4",
+    "caption": "Rüzgar türbini kanadında küçük açı farkı verimi nasıl değiştirir? 🌬️⚡\n\nANSYS Fluent ile 3B periyodik rotor kanadı kesiti üzerinde Lift/Drag oranı ve basınç dağılımı CFD analizi.\n🔹 Hesaplama maliyeti düşük periyodik sınır koşulu\n🔹 Akış ayrılması ve aerodinamik yük optimizasyonu\n\n💾 Kaydet & mühendis arkadaşına gönder!\n🔗 Tüm 13 gerçek analiz: guldalmuhendislik.com.tr\n\n#ansysfluent #cfd #aerodinamik #rüzgartürbini #yenilenebilirenerji #makinemühendisliği #uzaymühendisliği #simülasyon",
+    "dinamik": true
+  },
+  "linkedin": {
+    "id": "li_pvsyst_ges_2026-12-29",
+    "title": "20 MWp GES PVsyst Fizibilitesi & 7 Katmanlı PV Modül Termal FEA",
+    "description": "3B gölgelenme, PR analizi ve bağlantı kutusu termal dayanım doğrulaması.",
+    "url": "https://guldalmuhendislik.com.tr/pvsyst-ges-tasarim-fizibilite/",
+    "comment": "Tomarza’da 20 MWp şebeke bağlantılı GES projesiyle %83.64 PR başarısı elde ettik. ASES kongre yayını (ISBN 978-625-92474-3-4) ve 7 katmanlı PV modül + bağlantı kutusu ANSYS termal FEA doğrulamalarıyla teknik detaylara hakimiz. PVsyst ile GES tasarım ve fizibilite süreçlerini optimize edin. https://guldalmuhendislik.com.tr/pvsyst-ges-tasarim-fizibilite/ #PVsyst #GESFizibilite #TermalFEA #ArGeMuhendisleri #EnerjiVerimliliği",
+    "dinamik": true
+  }
+}
