@@ -1,7 +1,7 @@
 {
   "tarih": "2026-12-29",
   "kaynak": "GULDAL_AI_FABRIKASI_RX9060XT",
-  "uretildi_utc": "2026-12-28T21:32:08+00:00",
+  "uretildi_utc": "2026-12-28T22:55:54+00:00",
   "reel1": {
     "id": "piston_fatigue_2026-12-29",
     "marker": "Motor bloğu kırılmadan önce ANSYS bunu nasıl gör",
@@ -21,7 +21,7 @@
     "title": "20 MWp GES PVsyst Fizibilitesi & 7 Katmanlı PV Modül Termal FEA",
     "description": "3B gölgelenme, PR analizi ve bağlantı kutusu termal dayanım doğrulaması.",
     "url": "https://guldalmuhendislik.com.tr/pvsyst-ges-tasarim-fizibilite/",
-    "comment": "Tomarza’da 20 MWp şebeke bağlantılı GES projesiyle %83.64 PR başarısı elde ettik. ASES kongre yayını (ISBN 978-625-92474-3-4) ve 7 katmanlı PV modül + bağlantı kutusu ANSYS termal FEA doğrulamalarıyla teknik detaylara hakimiz. PVsyst ile GES tasarım ve fizibilite süreçlerini optimize edin. https://guldalmuhendislik.com.tr/pvsyst-ges-tasarim-fizibilite/ #PVsyst #GESFizibilite #TermalFEA #ArGeMuhendisleri #EnerjiVerimliliği",
+    "comment": "Tomarza’da 20 MWp şebeke bağlantılı GES projesinde %83.64 PR elde edildi. ASES kongre yayını (ISBN 978-625-92474-3-4) ve 7 katmanlı PV modül + bağlantı kutusu ANSYS termal FEA doğrulamasıyla yüksek kaliteli analizler sunuyoruz. PVsyst ile GES tasarım ve fizibilite süreçlerini detaylıca destekliyoruz. Daha fazla bilgi için: https://guldalmuhendislik.com.tr/pvsyst-ges-tasarim-fizibilite/ #PVsyst #GESFizibilite #TermalAnaliz #ANSYS #PVModül #ArGe",
     "dinamik": true
   }
 }
