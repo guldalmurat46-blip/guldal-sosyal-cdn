@@ -1,12 +1,12 @@
 {
   "tarih": "2026-12-30",
   "kaynak": "GULDAL_AI_FABRIKASI_RX9060XT",
-  "uretildi_utc": "2026-12-29T22:15:15+00:00",
+  "uretildi_utc": "2026-12-29T22:23:12+00:00",
   "reel1": {
-    "id": "asansor_tampon_en81_2026-12-30",
-    "marker": "Sadece von Mises Neden Yetmez? İnce Parçalarda B",
-    "videoUrl": "https://guldalmurat46-blip.github.io/guldal-sosyal-cdn/reels/2026-12-30/reels_01_asansor_tampon_en81.mp4",
-    "caption": "Sadece von Mises Neden Yetmez? İnce Parçalarda Burkulma (Buckling) Tuzağı! 🏗️⚠️ | Bölüm 03\n\nBasma yükü altındaki ince uzun bir mil, kolon veya piston kolu akma sınırına hiç ulaşmadan aniden yanlara doğru eğilip çökebilir. Buna Burkulma (Buckling) denir.\n\n1️⃣ Statik Analiz (von Mises): Malzemenin ezilip akmayacağını söyler ama kararlılık kaybını (instability) görmez!\n2️⃣ Eigenvalue Buckling (Özdeğer Burkulma): Parçanın hangi yük çarpanında (λ — Load Multiplier) yan tarafa fırlayacağını hesaplar.\n3️⃣ λ Nasıl Okunur?\n   • λ < 1 → Mevcut yükte parça burkulur (GÜVENSİZ ❌)\n   • λ = 1 → Tam kritik burkulma sınırında\n   • λ > 1 → Kritik yükün kaç katı emniyette olduğunu gösterir ✓\n4️⃣ Gerçek Örnek (EN 81-20 Hidrolik Tampon, 87,4 kN darbe):\n   • 42CrMo4 Piston Mili: 191,26 MPa (SF = 3,40)\n   • S355JR Gövde: 87,73 MPa (SF = 4,05)\n   • Burkulma Çarpanı: λ = 3,884 → Hem mukavemet hem kararlılık güvenli ✓\n\n💡 BONUS: Basmaya çalışan ince her parçada Static Structural çıkışını doğrudan Eigenvalue Buckling kutusuna bağla!\n\n💾 Basma yükü analizlerinde unutmamak için Kaydet!\n💬 Sen daha önce sadece statik analiz yapıp burkulmayı atladığın bir parça gördün mü?\n\n#ansys #mukavemet #burkulma #buckling #fea #makinemühendisliği #asansör #simülasyon #guldalmuhendislik",
+    "id": "tekil_gerilme_singularity_2026-12-30",
+    "marker": "ANSYS'te Mesh Sıklaştırdıkça Gerilme Neden Sürek",
+    "videoUrl": "https://guldalmurat46-blip.github.io/guldal-sosyal-cdn/reels/2026-12-30/reels_01_tekil_gerilme_singularity.mp4",
+    "caption": "ANSYS'te Mesh Sıklaştırdıkça Gerilme Neden Sürekli Artıyor? (Singularity Tuzağı!) ⚙️⚠️ | Bölüm 01\n\nAğı küçülttükçe maksimum gerilme 120 → 240 → 480 MPa diye tırmanıyorsa parçan mutlaka kırılacak demek değildir — büyük ihtimalle Tekil Gerilme (Stress Singularity) tuzağındasın!\n\n1️⃣ Gerçek Gerilme vs Singularity: Gerçek gerilme mesh inceldikçe sabit bir değere oturur (yakınsar); singularity ise mesh küçüldükçe sonsuza doğru artmaya devam eder.\n2️⃣ En Yaygın 2 Sebep:\n   • Sıfır radüslü keskin 90° iç köşe (teorik olarak sonsuz gerilme yığılması)\n   • Noktasal kuvvet (Point Load) veya keskin Fixed Support mesnet kenarı\n3️⃣ 3 Adımda Nasıl Ayırt Edersin? Kaba → Orta → İnce ağda aynı noktayı oku; değer sabitlenmiyorsa o nokta matematiksel bir piktir.\n4️⃣ Doğru Çözüm: Geometriye gerçek imalat radüsü (fillet) ekle ve Saint-Venant prensibine göre mesnet kenarından birkaç eleman uzaktaki gerçek gerilmeyi değerlendir.\n\n💡 BONUS BİLGİ: Sadece kırmızı 'Max' etiketine bakıp parçayı kalınlaştırma — Probe aracıyla köşeden 2 eleman uzağı ölçerek gerçek nominal gerilmeyi gör!\n\n💾 FEA analizlerinde sahte kırılma alarmına düşmemek için Kaydet!\n💬 Senin analizlerinde de mesh inceldikçe stresin patladığı oldu mu? Yorumda yaz.\n\n#ansys #ansysmechanical #fea #singularity #mukavemet #mesh #makinemühendisliği #simülasyon #guldalmuhendislik",
     "dinamik": false
   },
   "reel2": {
