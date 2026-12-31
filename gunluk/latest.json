@@ -1,27 +1,27 @@
 {
-  "tarih": "2026-12-30",
+  "tarih": "2026-12-31",
   "kaynak": "GULDAL_AI_FABRIKASI_RX9060XT",
-  "uretildi_utc": "2026-12-29T22:23:12+00:00",
+  "uretildi_utc": "2026-12-31T09:35:47+00:00",
   "reel1": {
-    "id": "tekil_gerilme_singularity_2026-12-30",
-    "marker": "ANSYS'te Mesh Sıklaştırdıkça Gerilme Neden Sürek",
-    "videoUrl": "https://guldalmurat46-blip.github.io/guldal-sosyal-cdn/reels/2026-12-30/reels_01_tekil_gerilme_singularity.mp4",
-    "caption": "ANSYS'te Mesh Sıklaştırdıkça Gerilme Neden Sürekli Artıyor? (Singularity Tuzağı!) ⚙️⚠️ | Bölüm 01\n\nAğı küçülttükçe maksimum gerilme 120 → 240 → 480 MPa diye tırmanıyorsa parçan mutlaka kırılacak demek değildir — büyük ihtimalle Tekil Gerilme (Stress Singularity) tuzağındasın!\n\n1️⃣ Gerçek Gerilme vs Singularity: Gerçek gerilme mesh inceldikçe sabit bir değere oturur (yakınsar); singularity ise mesh küçüldükçe sonsuza doğru artmaya devam eder.\n2️⃣ En Yaygın 2 Sebep:\n   • Sıfır radüslü keskin 90° iç köşe (teorik olarak sonsuz gerilme yığılması)\n   • Noktasal kuvvet (Point Load) veya keskin Fixed Support mesnet kenarı\n3️⃣ 3 Adımda Nasıl Ayırt Edersin? Kaba → Orta → İnce ağda aynı noktayı oku; değer sabitlenmiyorsa o nokta matematiksel bir piktir.\n4️⃣ Doğru Çözüm: Geometriye gerçek imalat radüsü (fillet) ekle ve Saint-Venant prensibine göre mesnet kenarından birkaç eleman uzaktaki gerçek gerilmeyi değerlendir.\n\n💡 BONUS BİLGİ: Sadece kırmızı 'Max' etiketine bakıp parçayı kalınlaştırma — Probe aracıyla köşeden 2 eleman uzağı ölçerek gerçek nominal gerilmeyi gör!\n\n💾 FEA analizlerinde sahte kırılma alarmına düşmemek için Kaydet!\n💬 Senin analizlerinde de mesh inceldikçe stresin patladığı oldu mu? Yorumda yaz.\n\n#ansys #ansysmechanical #fea #singularity #mukavemet #mesh #makinemühendisliği #simülasyon #guldalmuhendislik",
-    "dinamik": false
+    "id": "nasa_c3x_film_sogutma_2026-12-31",
+    "marker": "Jet Motoru Türbin Kanadı 1500°C Gazda Nasıl Erim",
+    "videoUrl": "https://guldalmurat46-blip.github.io/guldal-sosyal-cdn/reels/2026-12-31/reels_01_nasa_c3x_film_sogutma.mp4",
+    "caption": "Jet Motoru Türbin Kanadı 1500°C Gazda Nasıl Erimeden Çalışır? ✈️🔥 | Bölüm 05\n\n1️⃣ Film Soğutma: Kompresörden gelen serin hava, kanadın yüzeyinde ince bir koruyucu hava tabakası oluşturur.\n2️⃣ CHT Analizi: Sıcak gaz akışı ile metal içi ısı transferi eşzamanlı çözülerek gerçek sıcaklık analizi yapılır.\n3️⃣ Y+ Hassasiyeti: SST k-ω modeli ve düşük y+ (<1) prizma ağı, yüzey ısı taşınımını doğru yakalar.\n4️⃣ En Kritik Nokta: Stagnation Point, en yüksek ısı akısını alır ve en çok soğutma gereksinimi vardır.\n\n💡 BONUS: NASA C3X verisi, CHT analizlerini doğrulamak için kullanılır ve mühendislik dünyasında standart kabul edilir.\n\n💾 Kaydet ve yorumla! Isı transferi ve havacılık mühendisliği serisini takip et!\n\n#uzaymühendisliği #havacılık #gaztürbini #ısıtransferi #ansysfluent #cfd #cht #makinemühendisliği #guldalmuhendislik",
+    "dinamik": true
   },
   "reel2": {
-    "id": "taylor_kabarcigi_vof_2026-12-30",
-    "marker": "CFD'de Renkli Görsel Üretmek Kolay — Peki Simüla",
-    "videoUrl": "https://guldalmurat46-blip.github.io/guldal-sosyal-cdn/reels/2026-12-30/reels_02_taylor_kabarcigi_vof.mp4",
-    "caption": "CFD'de Renkli Görsel Üretmek Kolay — Peki Simülasyonun Doğru mu? (V&V Rehberi) 🧪🌊 | Bölüm 04\n\nAkışkanlar mekaniğinde en tehlikeli tuzak, yanlış ayarla üretilmiş güzel renkli konturlara inanmaktır. Bir CFD analizini bilimsel olarak doğrulamanın 4 adımı:\n\n1️⃣ Yapısal Ağ (Hex8 + Inflation): Boru duvarındaki ince sıvı filmini çözebilmek için düzgün O-grid Hex8 ve duvar sıklaştırması kur.\n2️⃣ Doğru Fiziksel Model: İki fazlı akışta VOF arayüz takibi ve yüzey gerilimi (CSF) doğru seçilmezse kabarcık şekli bozulur.\n3️⃣ Sadece Residual Yetmez: Kütle korunumu (Mass Balance) ve fiziksel monitörlerin (hız, basınç kaybı) sabitlendiğini gör.\n4️⃣ Deney / Literatür Doğrulaması (Validation): Önce bilinen bir deneyi tuttur!\n   • Örnek (Hernandez-Perez 2011, Dikey Boru Taylor Kabarcığı):\n   • Deneysel hız: 0,494 m/s  vs  ANSYS Fluent CFD: 0,506 m/s (%2,4 sapma ✓)\n\n💡 BONUS: Yeni bir tasarım çözeceksen önce benzer bir literatür deneyini doğrulayıp aynı çözücü reçetesiyle tasarıma geç!\n\n💾 CFD tez ve proje doğrulama adımları için Kaydet!\n💬 CFD'de en çok hangi aşamada zorlanıyorsun? Yorumda yaz.\n\n#cfd #ansysfluent #vof #akışkanlarmekaniği #mühendislik #uzaymühendisliği #makinemühendisliği #guldalmuhendislik",
-    "dinamik": false
+    "id": "mil_egilme_burulma_2026-12-31",
+    "marker": "Milde Kırılma Neden Hep Kademe Köşesinden Başlar",
+    "videoUrl": "https://guldalmurat46-blip.github.io/guldal-sosyal-cdn/reels/2026-12-31/reels_02_mil_egilme_burulma.mp4",
+    "caption": "Milde Kırılma Neden Hep Kademe Köşesinden Başlar? (Radüs, Kt ve Sehim) 🔧⚠️ | Bölüm 06\n\n1️⃣ Gerilme Yığılması (Kt): Kuvvet akış çizgileri keskin 90° köşede sıkışır; yerel gerilme nominal değerin 2–3 katına fırlayabilir. Radüsü (fillet) büyütmek yorulma ömrünü dramatik artırır.\n2️⃣ Sadece Gerilme Yetmez — Sehim Limiti: Mildeki gerilme tamamen güvenli kalsa bile, aşırı eğilme ve yatak eğim açısı rulmanları ve dişli kavrama temasını kilitler!\n3️⃣ Birleşik Yük: Mil hem eğilme (σ) hem burulma (τ) taşır; ikisi birlikte von Mises eşdeğer gerilmesini oluşturur.\n\n⚠️ Sık Yapılan FEA Hatası: Yatak yüzeyine Fixed Support verme! Gerçek serbestliği korumak için Cylindrical veya Bearing Support kullan.\n\n💡 BONUS: Radüs bölgesinde lokal mesh sıklaştırması yapmadan okunan pik değer gerçek gerilmeyi düşük gösterebilir!\n\n💾 Makine elemanları ve SolidWorks/ANSYS tasarımların için Kaydet!\n\n#makineelemanları #mukavemet #ansys #fea #solidworks #krankmili #makinemühendisliği #guldalmuhendislik",
+    "dinamik": true
   },
   "linkedin": {
-    "id": "li_statik_2026-12-30",
-    "title": "Tam Montaj Transient Dinamik & Yorulma (Fatigue) FEA",
-    "description": "Piston–biyel–krank mekanizmasında üretim öncesi çevrimsel ömür doğrulaması.",
-    "url": "https://guldalmuhendislik.com.tr/ansys-fea-mukavemet-analizi/",
-    "comment": "Tam piston-biyel-krank mekanizması ANSYS Mechanical transient dinamik ve çevrimsel yorulma (fatigue) analizi, temas basınçları ve kritik radüs emniyet kontrolü.",
-    "dinamik": false
+    "id": "li_solidworks_cad_2026-12-31",
+    "title": "SolidWorks 3B Parametrik CAD, Sac Metal (.DXF) & Kaynaklı İmalat Paketi",
+    "description": "Lazer kesim, abkant büküm ve CNC üretime doğrudan hazır mühendislik tasarımı.",
+    "url": "https://guldalmuhendislik.com.tr/solidworks-3d-cad-tasarim/",
+    "comment": "SolidWorks parametrik 3B montaj, sac metal açılımı (.DXF), kaynaklı konstrüksiyon ve toleranslı imalat resimleriyle projenizi tamamlamak mı istiyorsunuz? ANSYS uyumlu STEP dosyası ve BOM listesiyle detaylı bir paket sunuyoruz. Daha fazla bilgi için [guldalmuhendislik.com.tr](https://guldalmuhendislik.com.tr/solidworks-3d-cad-tasarim/). #SolidWorks #CAD Tasarım #SacMetal #ANSYS #3DCAD #BOM",
+    "dinamik": true
   }
 }
